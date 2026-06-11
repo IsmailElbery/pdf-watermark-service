@@ -1,7 +1,7 @@
 # 💧 PDF Watermark Service
 
-[![Docker Pulls](https://img.shields.io/docker/pulls/ismailelbery/pdf-watermark-service?style=flat-square)](https://hub.docker.com/r/ismailelbery/pdf-watermark-service)
-[![Tests](https://img.shields.io/github/actions/workflow/status/IsmailElbery/pdf-watermark-service/run-tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/IsmailElbery/pdf-watermark-service/actions)
+[![Docker Pulls](https://img.shields.io/docker/pulls/ismailbery/pdf-watermark-service?style=flat-square)](https://hub.docker.com/r/ismailbery/pdf-watermark-service)
+[![Tests](https://img.shields.io/github/actions/workflow/status/IsmailElbery/pdf-watermark-service/run-tests.yml?branch=master&label=tests&style=flat-square)](https://github.com/IsmailElbery/pdf-watermark-service/actions)
 [![License](https://img.shields.io/github/license/IsmailElbery/pdf-watermark-service?style=flat-square)](LICENSE.md)
 
 A self-hosted, Docker-ready **watermarking microservice** with a simple HTTP API. Send it a PDF (or a Word/Excel/PowerPoint file) and get back a watermarked PDF — with full **Arabic / RTL text support**.
@@ -32,7 +32,7 @@ Built with PHP (FPDI + tFPDF) and LibreOffice headless for Office-to-PDF convers
 docker run -d \
   -p 8080:80 \
   -e API_KEY=your-secret-key \
-  ismailelbery/pdf-watermark-service:latest
+  ismailbery/pdf-watermark-service:latest
 ```
 
 ### Docker Compose
@@ -40,7 +40,7 @@ docker run -d \
 ```yaml
 services:
   watermark:
-    image: ismailelbery/pdf-watermark-service:latest
+    image: ismailbery/pdf-watermark-service:latest
     ports:
       - "8080:80"
     environment:

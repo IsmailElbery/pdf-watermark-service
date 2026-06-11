@@ -1,6 +1,6 @@
 services:
   watermark:
-    image: ismailelbery/pdf-watermark-service:latest
+    image: ismailbery/pdf-watermark-service:latest
     build: .
     ports:
       - "8080:80"
