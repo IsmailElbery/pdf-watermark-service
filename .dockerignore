@@ -1,0 +1,12 @@
+.git
+vendor
+storage/tmp/*
+.env
+tests
+docker-compose.yml
+Dockerfile
+*.md
+!README.md
+fonts/unifont/*.mtx.php
+fonts/unifont/*.cw.dat
+fonts/unifont/*.cw127.php

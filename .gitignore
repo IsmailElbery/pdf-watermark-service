@@ -1,0 +1,14 @@
+/vendor/
+/.env
+/storage/tmp/*
+!/storage/tmp/.gitkeep
+/fonts/unifont/*.mtx.php
+/fonts/unifont/*.cw.dat
+/fonts/unifont/*.cw127.php
+.phpunit.result.cache
+.phpunit.cache/
+CLAUDE.md
+
+# Local artifacts from running the README curl examples / smoke tests
+*-watermarked.pdf
+smoke-out-*.pdf
